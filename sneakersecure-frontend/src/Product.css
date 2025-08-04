@@ -1,0 +1,67 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fef6f9;
+  margin: 0;
+  padding: 0;
+}
+
+.product-page {
+  text-align: center;
+  padding: 2rem;
+}
+
+.product-page h1 {
+  color: #ff6fa0;
+}
+
+.product-page p {
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.sneaker-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 1rem;
+  width: 220px;
+  transition: transform 0.2s ease;
+}
+
+.sneaker-card:hover {
+  transform: scale(1.05);
+}
+
+.sneaker-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.sneaker-card h3 {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.sneaker-card span {
+  font-weight: bold;
+  color: #fff;
+  background: #c88aff;
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.sneaker-card.fake span {
+  background: #ff6f6f;
+}
+
+.sneaker-card.legit span {
+  background: #8fd99b;
+}
